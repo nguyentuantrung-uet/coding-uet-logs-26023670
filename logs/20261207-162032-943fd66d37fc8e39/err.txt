@@ -1,0 +1,45 @@
+=== #1 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-_k8k6_tt\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #2 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-svba6lvd\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #3 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-tergjwsx\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #4 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-ni9ll9bd\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #5 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-bept46k7\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #6 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-m89j8j1p\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #7 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-5a0dgi6g\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #8 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-w001vxj4\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #9 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-pxhfhqtl\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
