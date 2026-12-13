@@ -1,0 +1,20 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-n3n2hjnv\main.py", line 7, in <module>
+    so = int(item)
+ValueError: invalid literal for int() with base 10: '1 10 2 9 3 8 4 7 5 6'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-2zdqarpx\main.py", line 7, in <module>
+    so = int(item)
+ValueError: invalid literal for int() with base 10: '2 4 6 8 10 12'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-h84otxzd\main.py", line 7, in <module>
+    so = int(item)
+ValueError: invalid literal for int() with base 10: '1 3 5 7 9 11'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-5js12cxz\main.py", line 7, in <module>
+    so = int(item)
+ValueError: invalid literal for int() with base 10: '0 -1 -2 -3 -4 5'
