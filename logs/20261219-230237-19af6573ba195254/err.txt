@@ -1,0 +1,24 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-u3ef5nwr\main.py", line 12, in <module>
+    nums.append(int(curr()))
+                    ~~~~^^
+TypeError: 'str' object is not callable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-xj216o1_\main.py", line 12, in <module>
+    nums.append(int(curr()))
+                    ~~~~^^
+TypeError: 'str' object is not callable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-dedrlpj2\main.py", line 12, in <module>
+    nums.append(int(curr()))
+                    ~~~~^^
+TypeError: 'str' object is not callable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-04gn5ygr\main.py", line 12, in <module>
+    nums.append(int(curr()))
+                    ~~~~^^
+TypeError: 'str' object is not callable
