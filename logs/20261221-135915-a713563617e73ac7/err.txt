@@ -1,0 +1,30 @@
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-oejipqow\main.py", line 21, in <module>
+    x1 = (-b + math.sqrt(delta)) / (2 * a)
+               ^^^^
+NameError: name 'math' is not defined. Did you forget to import 'math'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-j7cd2i6i\main.py", line 21, in <module>
+    x1 = (-b + math.sqrt(delta)) / (2 * a)
+               ^^^^
+NameError: name 'math' is not defined. Did you forget to import 'math'?
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-o9blmm8k\main.py", line 21, in <module>
+    x1 = (-b + math.sqrt(delta)) / (2 * a)
+               ^^^^
+NameError: name 'math' is not defined. Did you forget to import 'math'?
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-jipriafs\main.py", line 21, in <module>
+    x1 = (-b + math.sqrt(delta)) / (2 * a)
+               ^^^^
+NameError: name 'math' is not defined. Did you forget to import 'math'?
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-1lrag5cf\main.py", line 18, in <module>
+    x = (-b + math.sqrt(delta)) / (2 * a)
+              ^^^^
+NameError: name 'math' is not defined. Did you forget to import 'math'?

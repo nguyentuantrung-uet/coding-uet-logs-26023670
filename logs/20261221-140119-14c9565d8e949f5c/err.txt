@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-mz7c7fk_\main.py", line 26
+    print("Nghiem x1 =, x2 =", f"{x1, x2:.2f}"
+         ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-xxvwhk_m\main.py", line 26
+    print("Nghiem x1 =, x2 =", f"{x1, x2:.2f}"
+         ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-7undv192\main.py", line 26
+    print("Nghiem x1 =, x2 =", f"{x1, x2:.2f}"
+         ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-cc7wvqw0\main.py", line 26
+    print("Nghiem x1 =, x2 =", f"{x1, x2:.2f}"
+         ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-uuos9w5w\main.py", line 26
+    print("Nghiem x1 =, x2 =", f"{x1, x2:.2f}"
+         ^
+SyntaxError: '(' was never closed
+=== #6 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-9reu_qv9\main.py", line 26
+    print("Nghiem x1 =, x2 =", f"{x1, x2:.2f}"
+         ^
+SyntaxError: '(' was never closed
+=== #7 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-5cptths5\main.py", line 26
+    print("Nghiem x1 =, x2 =", f"{x1, x2:.2f}"
+         ^
+SyntaxError: '(' was never closed
+=== #8 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-wo6vvc1e\main.py", line 26
+    print("Nghiem x1 =, x2 =", f"{x1, x2:.2f}"
+         ^
+SyntaxError: '(' was never closed
+=== #9 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-ipmr4day\main.py", line 26
+    print("Nghiem x1 =, x2 =", f"{x1, x2:.2f}"
+         ^
+SyntaxError: '(' was never closed
+=== #10 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-cj26gs74\main.py", line 26
+    print("Nghiem x1 =, x2 =", f"{x1, x2:.2f}"
+         ^
+SyntaxError: '(' was never closed

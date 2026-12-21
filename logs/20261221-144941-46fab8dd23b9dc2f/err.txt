@@ -1,0 +1,36 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-yhf3q9iv\main.py", line 14, in <module>
+    print(is_Prime)
+          ^^^^^^^^
+NameError: name 'is_Prime' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-wxi1e2of\main.py", line 14, in <module>
+    print(is_Prime)
+          ^^^^^^^^
+NameError: name 'is_Prime' is not defined
+=== #17 ===
+Traceback (most recent call last):
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-h14ljy6k\main.py", line 14, in <module>
+    print(is_Prime)
+          ^^^^^^^^
+NameError: name 'is_Prime' is not defined
+=== #24 ===
+Traceback (most recent call last):
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-nom_ln3t\main.py", line 14, in <module>
+    print(is_Prime)
+          ^^^^^^^^
+NameError: name 'is_Prime' is not defined
+=== #32 ===
+Traceback (most recent call last):
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-ea6xo8_l\main.py", line 14, in <module>
+    print(is_Prime)
+          ^^^^^^^^
+NameError: name 'is_Prime' is not defined
+=== #39 ===
+Traceback (most recent call last):
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-q4xrbfaf\main.py", line 14, in <module>
+    print(is_Prime)
+          ^^^^^^^^
+NameError: name 'is_Prime' is not defined

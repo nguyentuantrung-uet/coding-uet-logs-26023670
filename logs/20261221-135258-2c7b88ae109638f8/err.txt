@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-wyo7j9bs\main.py", line 19
+    print("Nghiem kep x =", f{x:.2f})
+                                 ^
+SyntaxError: invalid decimal literal
+=== #2 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-8fs_u47h\main.py", line 19
+    print("Nghiem kep x =", f{x:.2f})
+                                 ^
+SyntaxError: invalid decimal literal
+=== #3 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-gyebqx84\main.py", line 19
+    print("Nghiem kep x =", f{x:.2f})
+                                 ^
+SyntaxError: invalid decimal literal
+=== #4 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-sw0p11ub\main.py", line 19
+    print("Nghiem kep x =", f{x:.2f})
+                                 ^
+SyntaxError: invalid decimal literal
+=== #5 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-sxngv3vw\main.py", line 19
+    print("Nghiem kep x =", f{x:.2f})
+                                 ^
+SyntaxError: invalid decimal literal
+=== #6 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-swu2gkgu\main.py", line 19
+    print("Nghiem kep x =", f{x:.2f})
+                                 ^
+SyntaxError: invalid decimal literal
+=== #7 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-4duhw_xc\main.py", line 19
+    print("Nghiem kep x =", f{x:.2f})
+                                 ^
+SyntaxError: invalid decimal literal
+=== #8 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-2jku_w85\main.py", line 19
+    print("Nghiem kep x =", f{x:.2f})
+                                 ^
+SyntaxError: invalid decimal literal
+=== #9 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-u6zs3h7l\main.py", line 19
+    print("Nghiem kep x =", f{x:.2f})
+                                 ^
+SyntaxError: invalid decimal literal
+=== #10 ===
+  File "C:\Users\TANTRU~1\AppData\Local\Temp\py-run-bkh2d_6f\main.py", line 19
+    print("Nghiem kep x =", f{x:.2f})
+                                 ^
+SyntaxError: invalid decimal literal
